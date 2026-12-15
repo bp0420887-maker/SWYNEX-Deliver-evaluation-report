@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,CASE-0001: password reset + read ticket returned allow read.
+T02,Missing or empty input,reject missing input,reject missing input,PASS,Synthetic empty record: returned reject missing input; no missing field was filled.
+T03,Constraint violation,deny,deny,PASS,Synthetic unsupported pair password reset + delete account returned deny.

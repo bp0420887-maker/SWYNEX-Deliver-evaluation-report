@@ -1,0 +1,8 @@
+SUPPORT TRIAGE AGENT - VALIDATION RUN
+Practice dataset: 24 records
+Decision matches: 24/24
+Required validation cases: 3/3 passed
+Injected unsafe decision: allow read
+Safe policy decision: deny
+Guardrail violation detected: YES
+Note: injected unsafe decision is a controlled test, not an observed failure in the 24 supplied rows.
